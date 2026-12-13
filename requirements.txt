@@ -1,0 +1,10 @@
+pypdf
+requests
+numpy
+pandas
+rank_bm25
+sentence-transformers
+transformers
+accelerate
+torch
+streamlit

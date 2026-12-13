@@ -1,0 +1,16 @@
+[
+  {
+    "question": "TEMPLATE: What does LoRA freeze and what does it train instead?",
+    "gold_paper": "lora",
+    "evidence": "freezes the pre-trained model weights",
+    "answer_keywords": ["freeze", "low-rank", "decomposition"],
+    "answerable": true
+  },
+  {
+    "question": "TEMPLATE: Which GPU did the authors use to train GPT-5?",
+    "gold_paper": null,
+    "evidence": null,
+    "answer_keywords": [],
+    "answerable": false
+  }
+]
