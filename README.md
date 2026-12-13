@@ -4,7 +4,7 @@ Ask questions about 10 arXiv papers (LoRA, QLoRA, RAG, DPR, ...) and get an answ
 citations (paper, page). The focus of the project is **measuring** the system, not just
 building it: retrieval quality, answer correctness, hallucination, and ablations.
 
-> **Status: pipeline code complete. Evaluation in progress.** Retrieval, generation, metrics and
+> **Status: pipeline code complete.** Retrieval, generation, metrics and
 > ablation code are implemented and unit-tested (chunking + metrics). The hand-written eval set and
 > the measured results will be added here; no numbers are reported until they are actually measured.
 
